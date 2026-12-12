@@ -7,6 +7,6 @@
     <option name="highlightUnknownReferencesEnabled" value="true" />
     <option name="conditionalSymbolResolutionEnabled" value="false" />
     <option name="cacheEnabled" value="true" />
-    <option name="useBuiltinFormatter" value="false" />
+    <option name="useBuiltinFormatter" value="true" />
   </component>
 </project>

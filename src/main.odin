@@ -1,10 +1,10 @@
-package imgui_example_glfw_wgpu
+package main
 
 // This is an example of using the bindings with GLFW and WebGPU.
 
-import im "lib/odin-imgui-main"
-import "lib/odin-imgui-main/imgui_impl_glfw"
-import "lib/odin-imgui-main/imgui_impl_wgpu"
+import im "lib/odin_imgui"
+import "lib/odin_imgui/imgui_impl_glfw"
+import "lib/odin_imgui/imgui_impl_wgpu"
 
 import "base:runtime"
 

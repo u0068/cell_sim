@@ -2,7 +2,6 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/src/lib/odin_imgui" vcs="Git" />
   </component>
 </project>

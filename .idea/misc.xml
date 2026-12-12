@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CidrRootsConfiguration">
+    <excludeRoots>
+      <file path="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps" />
+      <file path="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui" />
+      <file path="$PROJECT_DIR$/src/lib/odin_imgui/backend_deps" />
+      <file path="$PROJECT_DIR$/src/lib/odin_imgui/imgui" />
+      <file path="$PROJECT_DIR$/src/lib/odin_imgui/temp" />
+    </excludeRoots>
+  </component>
+</project>
