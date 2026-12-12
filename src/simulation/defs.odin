@@ -1,6 +1,8 @@
 package simulation
 
-Simulation :: struct {
+// Put these into relevant files later
+
+World :: struct {
     using grid: SpatialGrid,
     using substrate: SubstrateSettings,
     cells: #soa[dynamic]Cell,

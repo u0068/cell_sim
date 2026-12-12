@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="BackendCodeEditorMiscSettings">
-    <option name="/Default/Environment/Hierarchy/GeneratedFilesCacheKey/Timestamp/@EntryValue" value="4" type="long" />
+    <option name="/Default/Environment/Hierarchy/GeneratedFilesCacheKey/Timestamp/@EntryValue" value="8" type="long" />
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
     <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
     <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
@@ -13,70 +13,16 @@
     <option name="flavorId" value="CMakePlainProjectFlavor" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9fa196dd-a239-4b76-99e0-df0c703e55f2" name="Changes" comment="fixed some bugs">
-      <change beforePath="$PROJECT_DIR$/.idea/OdinSdkConfig.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/OdinSdkConfig.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/cell_sim.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/cell_sim.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="9fa196dd-a239-4b76-99e0-df0c703e55f2" name="Changes" comment="got imgui working">
+      <change afterPath="$PROJECT_DIR$/src/graphics/imgui_boilerplate.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/graphics/sim.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/graphics/ui.odin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/imgui.ini" beforeDir="false" afterPath="$PROJECT_DIR$/imgui.ini" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/LICENSE" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/build.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions_internal.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions_internal.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions_internal.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/gen_odin.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imconfig.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_glfw/imgui_impl_glfw.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_wgpu/fragment.wgsl" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_wgpu/imgui_impl_wgpu.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_wgpu/vertex.wgsl" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_internal.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_js.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_manual.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_windows_x64.lib" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/lib_name.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/build.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin_imgui/build.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/glfw_opengl3/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_webgl/build.sh" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_webgl/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_webgl/web/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_wgpu/build.sh" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_wgpu/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_wgpu/platform_glfw.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_wgpu/platform_js.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/js_wgpu/web/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/null/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/sdl2_directx11/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/sdl2_metal/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/sdl2_opengl3/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/sdl2_sdlrenderer2/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/sdl3_sdlgpu3/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/sdl3_sdlrenderer3/main.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/examples/test_all_windows.bat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_dx11/imgui_impl_dx11.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_dx12/imgui_impl_dx12.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_js/imgui_impl_js.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_metal/imgui_impl_metal.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_null/imgui_impl_null.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_opengl3/imgui_impl_opengl3.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_osx/imgui_impl_osx.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_sdl2/imgui_impl_sdl2.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_sdl3/imgui_impl_sdl3.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_sdlgpu3/imgui_impl_sdlgpu3.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_sdlrenderer2/imgui_impl_sdlrenderer2.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_sdlrenderer3/imgui_impl_sdlrenderer3.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_vulkan/imgui_impl_vulkan.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_webgl/fragment_300_es.glsl" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_webgl/imgui_impl_webgl.odin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_webgl/vertex_300_es.glsl" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lib/odin_imgui/imgui_impl_win32/imgui_impl_win32.odin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/graphics/main.odin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/graphics/os_glfw.odin" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main.odin" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.odin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/math/vec2.odin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/simulation/physics.odin" beforeDir="false" afterPath="$PROJECT_DIR$/src/simulation/defs.odin" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -87,7 +33,7 @@
     <option name="formatViaClangd" value="false" />
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/src/lib/odin_imgui" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -96,6 +42,9 @@
     &quot;assignee&quot;: &quot;u0068&quot;
   }
 }</component>
+  <component name="GitLabDefaultAccount">
+    <option name="defaultAccountId" value="8ce8d426-9579-4f0a-888d-7a09973bba20" />
+  </component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/u0068/cell_sim.git&quot;,
@@ -121,6 +70,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Odin Build.Debug.executor": "Run",
     "Odin Build.Unnamed.executor": "Run",
+    "Odin Build.graphics.executor": "Run",
     "Odin Build.imgui_example_glfw_wgpu.executor": "Run",
     "Python.build imgui.executor": "Run",
     "Python.build.executor": "Run",
@@ -133,12 +83,12 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/Users/g3nio/code/odin/cell_sim/src/graphics",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "configurable.group.appearance"
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.gitlab.GitLabSettingsConfigurable"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -150,15 +100,15 @@
       <recent name="C:\Users\g3nio\code\odin\cell_sim\src\lib" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.build imgui">
+  <component name="RunManager" selected="Odin Build.Debug">
     <configuration name="Debug" type="OdinRunConfiguration" factoryName="OdinRunConfiguration">
       <option name="compilerOptions" value="-debug -o:none" />
       <option name="programArguments" />
       <option name="projectDirectoryPath" value="$ProjectFileDir$/src" />
       <method v="2" />
     </configuration>
-    <configuration name="imgui_example_glfw_wgpu" type="OdinRunConfiguration" factoryName="OdinRunConfiguration" temporary="true">
-      <option name="projectDirectoryPath" value="$PROJECT_DIR$/src/lib/odin_imgui/examples/glfw_wgpu" />
+    <configuration name="graphics" type="OdinRunConfiguration" factoryName="OdinRunConfiguration" temporary="true">
+      <option name="projectDirectoryPath" value="$PROJECT_DIR$/src/graphics" />
       <option name="workingDirectory" value="$PROJECT_DIR$" />
       <method v="2" />
     </configuration>
@@ -188,13 +138,13 @@
     </configuration>
     <list>
       <item itemvalue="Odin Build.Debug" />
-      <item itemvalue="Odin Build.imgui_example_glfw_wgpu" />
+      <item itemvalue="Odin Build.graphics" />
       <item itemvalue="Python.build imgui" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Odin Build.graphics" />
         <item itemvalue="Python.build imgui" />
-        <item itemvalue="Odin Build.imgui_example_glfw_wgpu" />
       </list>
     </recent_temporary>
   </component>
@@ -215,10 +165,23 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="switched to imgui" />
     <MESSAGE value="fixed some bugs" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixed some bugs" />
+    <MESSAGE value="got rid of stuff i didnt need" />
+    <MESSAGE value="got imgui working" />
+    <option name="LAST_COMMIT_MESSAGE" value="got imgui working" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
