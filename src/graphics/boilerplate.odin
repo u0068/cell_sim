@@ -14,20 +14,21 @@ import "vendor:glfw"
 import "vendor:wgpu"
 import "vendor:wgpu/glfwglue"
 
-RenderState :: struct {
-    ctx:      runtime.Context,
-    window:   glfw.WindowHandle,
-    instance: wgpu.Instance,
-    adapter:  wgpu.Adapter,
-    device:   wgpu.Device,
-    surface:  wgpu.Surface,
-    queue:    wgpu.Queue,
-    config:   wgpu.SurfaceConfiguration,
+state : struct {
+    ctx:                runtime.Context,
+    window:             glfw.WindowHandle,
+    instance:           wgpu.Instance,
+    adapter:            wgpu.Adapter,
+    device:             wgpu.Device,
+    surface:            wgpu.Surface,
+    queue:              wgpu.Queue,
+    config:             wgpu.SurfaceConfiguration,
+    module:             wgpu.ShaderModule,
+    pipeline:           wgpu.RenderPipeline,
+    pipeline_layout:    wgpu.PipelineLayout,
 }
 
-state : RenderState
-
-imgui_setup :: proc() {
+setup :: proc() {
     state.ctx = context
 
     assert(glfw.Init() == true)
@@ -48,7 +49,7 @@ imgui_setup :: proc() {
     wgpu.InstanceRequestAdapter(state.instance, nil, { callback = on_adapter })
 }
 
-imgui_cleanup :: proc() {
+cleanup :: proc() {
     defer glfw.Terminate()
 
     defer glfw.DestroyWindow(state.window)

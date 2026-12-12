@@ -9,8 +9,8 @@ import sim "simulation"
 
 main :: proc() {
 
-	graphics.imgui_setup()
-	defer graphics.imgui_cleanup()
+	graphics.setup()
+	defer graphics.cleanup()
 
 	io := im.GetIO()
 	io.ConfigFlags += { .NavEnableKeyboard, .NavEnableGamepad }
@@ -25,12 +25,12 @@ main :: proc() {
 	for !glfw.WindowShouldClose(graphics.state.window) {
 		glfw.PollEvents()
 
-		graphics.render_cells(world)
-
 		if graphics.state.device == nil {
 			continue
 		}
 
 		graphics.render_ui(io)
+
+		graphics.render_cells(world)
 	}
 }
