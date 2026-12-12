@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Environment/Hierarchy/GeneratedFilesCacheKey/Timestamp/@EntryValue" value="6" type="long" />
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9fa196dd-a239-4b76-99e0-df0c703e55f2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/OdinSdkConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/cell_sim.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/Odin_SDK.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/graphics/main.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/graphics/os_glfw.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/math/vec2.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/simulation/physics.odin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/docs/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/docs/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/src/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/src/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/src/platform.h" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/src/platform.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_android_opengl3/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_android_opengl3/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_glfw_vulkan/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_glfw_vulkan/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_glfw_wgpu/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_glfw_wgpu/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_sdl2_wgpu/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_sdl2_wgpu/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_sdl3_wgpu/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/examples/example_sdl3_wgpu/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/imgui_widgets.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui/imgui_widgets.cpp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/../dist/vendor/wgpu/wgpu.odin" root0="FORCE_HIGHLIGHTING" />
+    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NKzci2sgYAJFkejvN7UTNxBUGn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Odin Build.Debug.executor": "Run",
+    "Odin Build.Unnamed.executor": "Run",
+    "Odin Build.imgui_example_glfw_wgpu.executor": "Run",
+    "Python.build.executor": "Run",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/g3nio/code/odin/cell_sim/src/graphics",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\g3nio\code\odin\cell_sim\src\graphics" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\g3nio\code\odin\cell_sim\src" />
+      <recent name="C:\Users\g3nio\code\odin\cell_sim\src\lib" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Odin Build.Debug">
+    <configuration name="Debug" type="OdinRunConfiguration" factoryName="OdinRunConfiguration">
+      <option name="compilerOptions" value="-debug -o:none" />
+      <option name="programArguments" />
+      <option name="projectDirectoryPath" value="$ProjectFileDir$/src" />
+      <method v="2" />
+    </configuration>
+    <configuration name="imgui_example_glfw_wgpu" type="OdinRunConfiguration" factoryName="OdinRunConfiguration" temporary="true">
+      <option name="compilerOptions" />
+      <option name="programArguments" />
+      <option name="projectDirectoryPath" value="$PROJECT_DIR$/src/lib/odin-imgui-main/examples/glfw_wgpu" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="build imgui" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="cell_sim" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/odin-imgui-main" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/odin-imgui-main/build.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Odin Build.Debug" />
+      <item itemvalue="Odin Build.imgui_example_glfw_wgpu" />
+      <item itemvalue="Python.build imgui" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.build imgui" />
+        <item itemvalue="Odin Build.imgui_example_glfw_wgpu" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [],
+  &quot;modificationCount&quot;: 2
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9fa196dd-a239-4b76-99e0-df0c703e55f2" name="Changes" comment="" />
+      <created>1797010629048</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797010629048</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
