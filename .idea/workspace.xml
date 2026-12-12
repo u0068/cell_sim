@@ -9,15 +9,44 @@
     <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
     <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
   </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="9fa196dd-a239-4b76-99e0-df0c703e55f2" name="Changes" comment="">
+    <list default="true" id="9fa196dd-a239-4b76-99e0-df0c703e55f2" name="Changes" comment="switched to imgui">
       <change afterPath="$PROJECT_DIR$/.idea/OdinSdkConfig.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/cell_sim.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/libraries/Odin_SDK.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imgui.ini" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/graphics/main.odin" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/graphics/os_glfw.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/build.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions_internal.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions_internal.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/dcimgui/dcimgui_nodefaultargfunctions_internal.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/gen_odin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imconfig.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_glfw/imgui_impl_glfw.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_wgpu/fragment.wgsl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_wgpu/imgui_impl_wgpu.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_impl_wgpu/vertex.wgsl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_internal.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_js.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_manual.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/imgui_windows_x64.lib" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/lib_name.odin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main.odin" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/math/vec2.odin" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/simulation/physics.odin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/odin-imgui-main/backend_deps/glfw/CMakeLists.txt" afterDir="false" />
@@ -43,6 +72,7 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/../dist/vendor/wgpu/wgpu.odin" root0="FORCE_HIGHLIGHTING" />
@@ -157,6 +187,10 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="switched to imgui" />
+    <option name="LAST_COMMIT_MESSAGE" value="switched to imgui" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
